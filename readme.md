@@ -77,6 +77,7 @@ No build step, no dependencies — plain HTML + CSS.
 | 14 | New CEA logo | Management-approved artwork used **as-is** (no edits) across header, hero, CTA, footer and watermarks; layout rules adapted for the portrait lockup; browser/PWA icons + favicon built from the same artwork. |
 | — | Encoding repair | Mojibake (`â€”`, `Â©`) fixed to `—` and `©`. The file was double-encoded UTF-8. |
 | 15 | CERTICEA link card | **CERTICEA — Staff Credentialing and Verification** added as the third card, so it sits in the **top-right** of the 3-column grid; href → <https://mc-cea.ksu.edu.sa/certicea/> (opens in a new tab). |
+| 16 | Procurement form + replacement requests | Procurement card retitled **Procurement of Medical Equipment Form** and repointed to `/ceapra/jform`; the **MAXIMO EAM** card removed and replaced by **Systems Replacement Requests** -> `/infrareq/`. |
 | — | File size | 8 byte-identical base64 logos (2.4 MB) → 1 shared PNG. Page weight down **94 %**. |
 
 ### Card set (current)
@@ -86,8 +87,8 @@ No build step, no dependencies — plain HTML + CSS.
 | 1 | MEDICAL EQUIPMENT DECOMMISSIONING ONLINE PROCESSES | `fa-recycle` | CEA SharePoint — decommissioning *(new tab)* |
 | 2 | BME Recalls and Alerts Tracker | `fa-bell` | SharePoint recall tracker *(new tab)* |
 | 3 | CERTICEA — Staff Credentialing and Verification | `fa-id-card` | `https://mc-cea.ksu.edu.sa/certicea/` *(new tab)* |
-| 4 | Procurement of Medical Equipment Portal | `fa-cart-shopping` | `https://mc-cea.ksu.edu.sa/ceapra/` *(new tab)* |
-| 5 | MAXIMO EAM (Enterprise Asset Management) system | `fa-screwdriver-wrench` | Maximo web client *(new tab)* |
+| 4 | Procurement of Medical Equipment Form | `fa-cart-shopping` | `https://mc-cea.ksu.edu.sa/ceapra/jform` *(new tab)* |
+| 5 | Systems Replacement Requests | `fa-file-signature` | `https://mc-cea.ksu.edu.sa/infrareq/` *(new tab)* |
 | 6 | MASTERCAP | `fa-clipboard-check` | SharePoint MasterCAP list *(new tab)* |
 | 7 | Report Untagged Devices | `fa-camera` | `https://mc-cea.ksu.edu.sa/tag/` |
 | 8 | CEA Policies and Procedures | `fa-gears` | CEA SharePoint — Policies and Procedures |
